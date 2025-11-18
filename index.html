@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitTrack - Landing & Registro Corporal</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Tipografía opcional -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-wrap">
+    <div class="nav-logo">
+      <img src="Logo.png" alt="Logo FitTrack">
+      <span>FitTrack</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-item">Sobre nosotros</a></li>
+      <li><a href="#servicios" class="nav-item">Servicios</a></li>
+      <li><a href="#registro" class="nav-item">Registro corporal</a></li>
+      <li><a href="#contacto" class="nav-item">Contacto</a></li>
+      <li><a href="#registro" class="nav-item primary">Unirme</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="logo-header">
+        <img src="Logo.png" alt="Logo FitTrack" />
+        <h1>FITTRACK</h1>
+      </div>
+      <h2 class="hero-title">Transforma tu cuerpo. Potencia tu vida.</h2>
+      <p class="hero-sub">Entrenamiento personalizado, nutrición y acompañamiento profesional.</p>
+      <div class="hero-ctas">
+        <a class="btn primary" href="#registro">Únete ahora</a>
+        <a class="btn ghost" href="#servicios">Nuestros servicios</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="wrap">
+        <div class="about-left">
+          <h3>Sobre FitTrack</h3>
+          <p>Somos un equipo de entrenadores profesionales enfocados en transformar resultados reales.
+            Programas a medida, entrenamientos en sitio o a domicilio y planes nutricionales comprobados.</p>
+          <a class="btn outline" href="#registro">Regístrate</a>
+        </div>
+        <div class="about-right">
+          <img src="sobre.jpg" alt="Entrenamiento">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section servicios">
+      <div class="wrap">
+        <h3>Servicios</h3>
+        <div class="services-grid">
+          <div class="service">
+            <div class="icon">🏋️</div>
+            <h4>Entrenamiento Personal</h4>
+            <p>Sesiones 1:1 adaptadas a tus metas.</p>
+          </div>
+          <div class="service">
+            <div class="icon">🍎</div>
+            <h4>Nutrición</h4>
+            <p>Planes prácticos y sostenibles.</p>
+          </div>
+          <div class="service">
+            <div class="icon">⚖️</div>
+            <h4>Recomposición Corporal</h4>
+            <p>Gana músculo y reduce grasa eficientemente.</p>
+          </div>
+          <div class="service">
+            <div class="icon">📈</div>
+            <h4>Valoración Física</h4>
+            <p>Mediciones y seguimiento profesional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANSFORMACIONES -->
+    <section class="section transforms">
+      <div class="wrap">
+        <h3>Transformaciones</h3>
+        <div class="trans-grid">
+          <div class="trans"><img src="tr1.avif" alt=""></div>
+          <div class="trans"><img src="tr2.webp" alt=""></div>
+          <div class="trans"><img src="tr3.jpg" alt=""></div>
+          <div class="trans"><img src="tr4.webp" alt=""></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTRO CORPORAL (TU FORMULARIO) -->
+    <section id="registro" class="section registro">
+      <div class="wrap grid-2">
+        <div class="form-shell">
+          <div class="card">
+            <h2>Registro Corporal</h2>
+
+            <!-- Datos Personales -->
+            <div class="card-row">
+              <h3>Datos Personales</h3>
+              <input type="text" id="nombre" placeholder="Nombre completo" required />
+              <input type="number" id="edad" placeholder="Edad" required />
+              <select id="genero" required>
+                <option value="">-- Selecciona tu género --</option>
+                <option value="hombre">Hombre</option>
+                <option value="mujer">Mujer</option>
+              </select>
+            </div>
+
+            <!-- Peso y altura -->
+            <div class="card-row imc-inputs">
+              <h3>Peso y Altura</h3>
+              <input type="number" id="peso" placeholder="Peso (kg)" step="0.1" required />
+              <input type="number" id="altura" placeholder="Altura (cm)" step="0.1" required />
+            </div>
+
+            <!-- Medidas -->
+            <div class="card-row">
+              <h3>Medidas Corporales</h3>
+              <div class="grid-medidas">
+                <input type="number" id="pantorrillaDer" placeholder="Pantorrilla derecha (cm)" />
+                <input type="number" id="pantorrillaIzq" placeholder="Pantorrilla izquierda (cm)" />
+                <input type="number" id="piernaDer" placeholder="Pierna derecha (cm)" />
+                <input type="number" id="piernaIzq" placeholder="Pierna izquierda (cm)" />
+                <input type="number" id="gluteo" placeholder="Gluteo (cm)" />
+                <input type="number" id="cintura" placeholder="Cintura (cm)" />
+                <input type="number" id="brazoDer" placeholder="Brazo derecho (cm)" />
+                <input type="number" id="brazoIzq" placeholder="Brazo izquierdo (cm)" />
+                <input type="number" id="muñeca" placeholder="Muñeca (cm)" />
+                <input type="number" id="pecho" placeholder="Pecho (cm)" />
+                <input type="number" id="cuello" placeholder="Cuello (cm)" />
+              </div>
+            </div>
+
+            <!-- IMC y botones -->
+            <div class="card-row imc">
+              <h3>Calculadora de IMC</h3>
+              <p>Usamos el peso y la altura que ingresaste para calcular tu IMC:</p>
+              <button class="btn primary" onclick="generarPDF()">Calcular IMC y Descargar PDF</button>
+              <p id="resultadoIMC"></p>
+            </div>
+
+            <!-- Rutina/Dieta -->
+            <div class="card-row rutina">
+              <h3>Rutina Sugerida</h3>
+              <p>Selecciona tu objetivo, género y nivel de experiencia para obtener una rutina personalizada:</p>
+              <select id="objetivo">
+                <option value="">-- Selecciona un objetivo --</option>
+                <option value="recomponer">Recomposicion</option>
+                <option value="definir">Definir / Bajar grasa</option>
+                <option value="mantener">Mantenerse</option>
+                <option value="subir">Subir masa muscular</option>
+              </select>
+              <select id="nivel">
+                <option value="">-- Selecciona tu nivel --</option>
+                <option value="principiante">Principiante</option>
+                <option value="intermedio">Intermedio</option>
+                <option value="avanzado">Avanzado</option>
+                <option value="futbolista">Futbolista</option>
+                <option value="personalizado">Personalizado</option>
+              </select>
+
+              <div class="btn-row">
+                <button onclick="generarRutina()" class="btn primary">Descargar rutina personalizada</button>
+                <button onclick="generarDieta()" class="btn outline">Descargar plan nutricional</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- PANEL DERECHO: beneficios / testimonios breves -->
+        <aside class="side-shell">
+          <div class="card side-card">
+            <h3>¿Por qué registrarte?</h3>
+            <ul class="benefits">
+              <li>Seguimiento profesional</li>
+              <li>Rutinas adaptadas</li>
+              <li>Planes nutricionales personalizados</li>
+              <li>Acceso a sesiones exclusivas</li>
+            </ul>
+            <a class="btn primary" href="#contacto">Habla con un coach</a>
+          </div>
+
+          <div class="card side-card testimonial">
+            <h3>Testimonios</h3>
+            <blockquote>
+              "Gracias a FitTrack bajé 8% de grasa y gané fuerza en 12 semanas."
+              <footer>— Dayana R.</footer>
+            </blockquote>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contacto">
+      <div class="wrap contact-grid">
+        <div class="contact-card card">
+          <h3>Get in touch</h3>
+          <p>Déjanos tu mensaje y te contactamos</p>
+          <input type="text" placeholder="Tu nombre">
+          <input type="email" placeholder="Tu email">
+          <textarea placeholder="Tu mensaje"></textarea>
+          <button class="btn primary">Enviar mensaje</button>
+        </div>
+        <div class="map card">
+          <h3>Nuestra sede</h3>
+          <div class="map-embed">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3535.850969318611!2d-82.413995!3d28.139238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88c2cce706dceeef%3A0xd85157ed2b3a5f41!2sBruce%20B.%20Downs%20Blvd%2C%20Tampa%2C%20FL%2033613!5e0!3m2!1ses!2sco!4v1731888712344!5m2!1ses!2sco" 
+    width="100%" 
+    height="300" 
+    style="border:0; border-radius: 12px;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-pro">
+
+  <!-- Texto introductorio -->
+  <div class="footer-intro">
+    <p>
+      ¡Hola! Somos FitTrack, la plataforma diseñada para ayudarte a transformar tu cuerpo y tu estilo de vida.
+      Nuestra misión es simple:<br>
+      <strong>hacer que entrenar y cuidarte sea más fácil, más personalizado y más efectivo.</strong>
+    </p>
+  </div>
+
+  <!-- GRID PRINCIPAL -->
+  <div class="footer-grid-pro">
+
+    <div class="footer-section">
+      <h4>Sobre FitTrack</h4>
+      <a href="#about">¿Quiénes somos?</a>
+      <a href="#servicios">Nuestros servicios</a>
+      <a href="#registro">Registro corporal</a>
+      <a href="#contacto">Contáctanos</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Ayuda</h4>
+      <a href="#">Preguntas frecuentes</a>
+      <a href="#">Soporte técnico</a>
+      <a href="#">Planes y precios</a>
+      <a href="#">Asesoría personalizada</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Legal</h4>
+      <a href="#">Términos de servicio</a>
+      <a href="#">Política de privacidad</a>
+      <a href="#">Cookies</a>
+      <a href="#">Aviso legal</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Síguenos</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">YouTube</a>
+      <div class="footer-icons">
+        <span>IG</span>
+        <span>FB</span>
+        <span>YT</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Divider -->
+  <hr class="footer-divider">
+
+  <!-- Línea inferior -->
+  <div class="footer-bottom-pro">
+    <div class="footer-flags">
+      <img src="https://flagcdn.com/w20/co.png">
+      <img src="https://flagcdn.com/w20/us.png">
+      <img src="https://flagcdn.com/w20/es.png">
+    </div>
+    <p>© 2025 FitTrack · Todos los derechos reservados</p>
+  </div>
+
+</footer>
+
+
+
+  <!-- Marca de agua (tu logo) -->
+  <img id="marcaAgua" src="Logo.png" alt="Marca de Agua" style="display: none;" />
+
+  <!-- SCRIPTS - manten tus archivos para que sigan funcionando -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+
+  <!-- Tus scripts existentes (mantener nombres para compatibilidad) -->
+  <script src="script.js"></script>
+  <script src="valoracion.js"></script>
+  <script src="rutina.js"></script>
+  <script src="dieta.js"></script>
+
+  <script>
+function toggleMenu() {
+  document.querySelector(".nav-links").classList.toggle("open");
+}
+</script>
+
+</body>
+
+</html>
